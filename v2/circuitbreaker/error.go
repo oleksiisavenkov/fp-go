@@ -1,4 +1,4 @@
-v// Package circuitbreaker provides error types and utilities for circuit breaker implementations.
+// Package circuitbreaker provides error types and utilities for circuit breaker implementations.
 package circuitbreaker
 
 import (
